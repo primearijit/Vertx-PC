@@ -19,7 +19,7 @@ vi.mock('@/desktop', () => ({
 }));
 
 vi.mock('@/shell/softwareUpdate', () => ({
-  useSoftwareUpdate: () => ({ currentVersion: '1.11.0' }),
+  useSoftwareUpdate: () => ({ currentVersion: '1.1.0' }),
 }));
 
 vi.mock('@/addons/store', () => ({
