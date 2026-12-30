@@ -11,9 +11,9 @@
 
 <br/>
 
-[![Latest release](https://img.shields.io/github/v/release/primearijt/Vertx-PC?style=for-the-badge&labelColor=0d1117)](https://github.com/primearijt/Vertx-PC/releases)
-[![License](https://img.shields.io/github/license/primearijt/Vertx-PC?style=for-the-badge&labelColor=0d1117)](https://github.com/primearijt/Vertx-PC/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/primearijt/Vertx-PC/total?style=for-the-badge&labelColor=0d1117)](https://github.com/primearijt/Vertx-PC/releases)
+[![Latest release](https://img.shields.io/github/v/release/primearijit/Vertx-PC?style=for-the-badge&labelColor=0d1117)](https://github.com/primearijit/Vertx-PC/releases)
+[![License](https://img.shields.io/github/license/primearijit/Vertx-PC?style=for-the-badge&labelColor=0d1117)](https://github.com/primearijit/Vertx-PC/blob/main/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/primearijit/Vertx-PC/total?style=for-the-badge&labelColor=0d1117)](https://github.com/primearijit/Vertx-PC/releases)
 
 <br/>
 
@@ -87,8 +87,8 @@ We welcome contributions to VertX! Please open an issue or pull request in this 
 
 ### Thanks to all contributors ❤
 
-<a href="https://github.com/primearijt/Vertx-PC/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=primearijt/Vertx-PC" />
+<a href="https://github.com/primearijit/Vertx-PC/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=primearijit/Vertx-PC" />
 </a>
 
 </div>
@@ -101,7 +101,7 @@ We welcome contributions to VertX! Please open an issue or pull request in this 
 
 VertX is distributed under GPLv3. For support, please use the repository issue tracker.
 
-[Open an issue](https://github.com/primearijt/Vertx-PC/issues)
+[Open an issue](https://github.com/primearijit/Vertx-PC/issues)
 
 </div>
 

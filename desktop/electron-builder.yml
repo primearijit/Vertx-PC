@@ -3,7 +3,7 @@
 # .github/workflows/desktop.yml, one runner per OS.
 appId: in.vertx.desktop
 productName: VertX
-copyright: Copyright © Kushagra Singh
+copyright: Copyright © Arijit Bera
 directories:
   output: release
   buildResources: build
@@ -48,9 +48,9 @@ mac:
 
 linux:
   # The package name (@bitchord/desktop) can't name a file; Linux programs are lowercase.
-  executableName: bitchord
+  executableName: vertx
   category: AudioVideo;Audio;Player
-  maintainer: Kushagra Singh
+  maintainer: Arijit Bera
   synopsis: Music player for YouTube Music
   target:
     - target: AppImage

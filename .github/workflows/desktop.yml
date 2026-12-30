@@ -222,7 +222,7 @@ jobs:
   # Once every installer is built: SHA256SUMS, and a GitHub build provenance
   # attestation for each installer and for SHA256SUMS, which ties the file to
   # this repository, this workflow and this commit. Anyone can check one with
-  # `gh attestation verify <file> -R primearijt/Vertx-PC`. A release gets
+  # `gh attestation verify <file> -R primearijit/Vertx-PC`. A release gets
   # SHA256SUMS attached; Run workflow keeps it as a run artifact.
   checksums:
     name: Checksums and attestations

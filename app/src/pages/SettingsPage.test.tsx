@@ -74,11 +74,11 @@ describe('SettingsPage colophon', () => {
 
     const githubLink = Array.from(footer!.querySelectorAll('a')).find((a) => a.textContent === 'GitHub')!;
     act(() => githubLink.click());
-    expect(mockOpenExternal).toHaveBeenCalledWith('https://github.com/primearijt/Vertx-PC');
+    expect(mockOpenExternal).toHaveBeenCalledWith('https://github.com/primearijit/Vertx-PC');
 
     const devLink = Array.from(footer!.querySelectorAll('a')).find((a) => a.textContent === 'Developer')!;
     act(() => devLink.click());
-    expect(mockOpenExternal).toHaveBeenCalledWith('https://github.com/primearijt/Vertx-PC/graphs/contributors');
+    expect(mockOpenExternal).toHaveBeenCalledWith('https://github.com/primearijit/Vertx-PC/graphs/contributors');
 
     const input = host.querySelector('input[aria-label="Search settings"]') as HTMLInputElement;
     act(() => {

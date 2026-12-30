@@ -283,7 +283,7 @@ interface DesktopApi {
   };
 }
 
-/** A release of primearijt/Vertx-PC newer than this app (desktop/src/updateRelease.ts). */
+/** A release of primearijit/Vertx-PC newer than this app (desktop/src/updateRelease.ts). */
 export interface AvailableUpdate {
   version: string;
   releaseUrl: string;

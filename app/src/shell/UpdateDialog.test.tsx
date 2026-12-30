@@ -42,7 +42,7 @@ const snapshot = (download: UpdateSnapshot['download'] = { state: 'idle' }, vers
   download,
   available: {
     version,
-    releaseUrl: `https://github.com/primearijt/Vertx-PC/releases/tag/v${version}`,
+    releaseUrl: `https://github.com/primearijit/Vertx-PC/releases/tag/v${version}`,
     notes: '## Fixes\n- **Bit-Perfect** works again\n- See https://example.com',
     asset: { name: `VertX-${version}.0-win-x64.exe`, url: 'https://example.com/a.exe', size: 1, sha256: null },
   },

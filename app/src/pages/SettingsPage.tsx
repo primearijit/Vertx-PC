@@ -60,10 +60,10 @@ function ConnectLinkRow() {
 }
 
 const DESKTOP_DETAIL = desktop?.platform === 'darwin' ? 'Menu bar' : 'System tray';
-const DEVELOPER_HREF = 'https://github.com/primearijt';
-const DESKTOP_DEVELOPER_HREF = 'https://github.com/primearijt/Vertx-PC/graphs/contributors';
+const DEVELOPER_HREF = 'https://github.com/primearijit';
+const DESKTOP_DEVELOPER_HREF = 'https://github.com/primearijit/Vertx-PC/graphs/contributors';
 const COLOPHON_LINKS = [
-  { label: 'GitHub', href: 'https://github.com/primearijt/Vertx-PC' },
+  { label: 'GitHub', href: 'https://github.com/primearijit/Vertx-PC' },
   { label: 'Developer', href: desktop || config.desktop ? DESKTOP_DEVELOPER_HREF : DEVELOPER_HREF },
 ] as const;
 

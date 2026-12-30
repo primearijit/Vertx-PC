@@ -4,15 +4,15 @@
 
 - Product name: `VertX`
 - Desktop version: `1.1.0`
-- GitHub release repository: `primearijt/Vertx-PC`
+- GitHub release repository: `primearijit/Vertx-PC`
 - Electron app ID: `in.vertx.desktop`
 - Windows installer artifact pattern: `VertX-1.1.0-win-x64.exe`
 - New app icon: `desktop/build/icon.png`, shared with the renderer favicon and browser-extension icons.
-- Update checker: GitHub `releases/latest` for `primearijt/Vertx-PC`; it selects the Windows x64 NSIS installer by the `-win-x64.exe` suffix.
+- Update checker: GitHub `releases/latest` for `primearijit/Vertx-PC`; it selects the Windows x64 NSIS installer by the `-win-x64.exe` suffix.
 
 ## Publishing the first release
 
-1. Push this source tree to `https://github.com/primearijt/Vertx-PC`.
+1. Push this source tree to `https://github.com/primearijit/Vertx-PC`.
 2. Create and publish a GitHub release tagged `v1.1.0`.
 3. The Desktop GitHub Actions workflow builds the installer and attaches it to the release. The release asset should be named `VertX-1.1.0-win-x64.exe`.
 4. Future releases must use higher semantic versions (for example `v1.1.1` or `v1.2.0`) so the in-app updater detects them.

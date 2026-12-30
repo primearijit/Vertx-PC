@@ -395,7 +395,7 @@ app.whenReady().then(async () => {
   await serveDesktopSettings();
   // VertX Connect: phones running VertX on this network (connect/manager.ts).
   serveConnect(() => mainWindow, fromPage);
-  // Software updates from primearijt/Vertx-PC releases (updates.ts).
+  // Software updates from primearijit/Vertx-PC releases (updates.ts).
   serveUpdates(() => mainWindow, fromPage);
 
   // The app's own folder in the user's Music directory, and its JSON config.

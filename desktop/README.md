@@ -86,7 +86,7 @@ Every release, and every *Run workflow*, gets `SHA256SUMS` and a GitHub build pr
 
 ```bash
 sha256sum -c SHA256SUMS --ignore-missing
-gh attestation verify VertX-1.1.0-win-x64.exe -R primearijt/Vertx-PC
+gh attestation verify VertX-1.1.0-win-x64.exe -R primearijit/Vertx-PC
 ```
 
 ### Running an unsigned build

@@ -8,7 +8,7 @@
  * updater independent from any mobile-app release stream.
  */
 
-export const UPDATE_REPO = 'primearijt/Vertx-PC';
+export const UPDATE_REPO = 'primearijit/Vertx-PC';
 export const LATEST_RELEASE_API = `https://api.github.com/repos/${UPDATE_REPO}/releases/latest`;
 export const RELEASES_PAGE = `https://github.com/${UPDATE_REPO}/releases/latest`;
 

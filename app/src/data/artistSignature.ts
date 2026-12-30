@@ -7,7 +7,7 @@ import { lyricsGet } from '@/lyrics/http';
 import { normalized } from './apple/artistPage';
 
 export const MAX_SIGNATURE_API_URL_LENGTH = 500;
-const USER_AGENT = 'VertX/1.1.0 (Desktop; +https://github.com/primearijt/Vertx-PC)';
+const USER_AGENT = 'VertX/1.1.0 (Desktop; +https://github.com/primearijit/Vertx-PC)';
 const PAPER_LUMINANCE = 0.92;
 const SCAN_WHITE_FRACTION = 0.55;
 
