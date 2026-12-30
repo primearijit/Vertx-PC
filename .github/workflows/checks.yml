@@ -44,4 +44,4 @@ jobs:
       - name: Build
         run: pnpm build
         env:
-          VITE_PARTY_SERVER_URL: https://party.example.com
+          VITE_PARTY_SERVER_URL: https://bitchord-listen-together.onrender.com/sync

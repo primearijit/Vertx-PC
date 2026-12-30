@@ -113,7 +113,7 @@ jobs:
       - name: Build the site and the app
         run: pnpm --filter @bitchord/desktop build:app
         env:
-          VITE_PARTY_SERVER_URL: ${{ secrets.VITE_PARTY_SERVER_URL || vars.VITE_PARTY_SERVER_URL || 'https://party.example.com' }}
+          VITE_PARTY_SERVER_URL: ${{ secrets.VITE_PARTY_SERVER_URL || vars.VITE_PARTY_SERVER_URL || 'https://bitchord-listen-together.onrender.com/sync' }}
           BITCHORD_ADDON_AUTH_URL: ${{ secrets.BITCHORD_ADDON_AUTH_URL }}
 
       - name: Check the native audio engine
