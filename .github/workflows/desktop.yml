@@ -36,9 +36,14 @@ jobs:
           - name: Windows
             os: windows-latest
             target: --win
-          - name: macOS
+          - name: macOS-ARM64
             os: macos-latest
             target: --mac
+            arch: arm64
+          - name: macOS-x64
+            os: macos-latest
+            target: --mac
+            arch: x64
           - name: Linux
             os: ubuntu-latest
             target: --linux
@@ -50,7 +55,7 @@ jobs:
     # exist; until then every build is unsigned (macOS ad-hoc), as before.
     # See "Code signing" in desktop/README.md.
     env:
-      SIGN_MAC: ${{ github.event_name == 'release' && matrix.name == 'macOS' && secrets.MAC_CSC_LINK != '' }}
+      SIGN_MAC: ${{ github.event_name == 'release' && startsWith(matrix.name, 'macOS') && secrets.MAC_CSC_LINK != '' }}
       SIGN_WINDOWS: ${{ github.event_name == 'release' && matrix.name == 'Windows' && secrets.SIGNPATH_API_TOKEN != '' }}
     defaults:
       run:
@@ -139,6 +144,9 @@ jobs:
           APPLE_TEAM_ID: ${{ env.SIGN_MAC == 'true' && secrets.APPLE_TEAM_ID || '' }}
         run: |
           args=(${{ matrix.target }} --publish never)
+          if [ -n "${{ matrix.arch }}" ]; then
+            args+=("--${{ matrix.arch }}")
+          fi
           if [ "$SIGN_MAC" = true ]; then
             if [ -z "$CSC_KEY_PASSWORD" ] || [ -z "$APPLE_ID" ] || [ -z "$APPLE_APP_SPECIFIC_PASSWORD" ] || [ -z "$APPLE_TEAM_ID" ]; then
               echo "::error::MAC_CSC_LINK is set, so MAC_CSC_KEY_PASSWORD, APPLE_ID, APPLE_APP_SPECIFIC_PASSWORD and APPLE_TEAM_ID must be too."
