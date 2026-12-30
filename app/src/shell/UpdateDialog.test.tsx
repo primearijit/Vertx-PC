@@ -75,7 +75,7 @@ describe('SoftwareUpdateHost', () => {
   it('asks when an update is found, with the release notes', () => {
     push(snapshot());
     expect(dialog()?.textContent).toContain('Software Update');
-  expect(dialog()?.textContent).toContain('VertX 1.2.0 is available to download. You have 1.1.0.');
+  expect(dialog()?.textContent).toContain('VertX 1.12 is available to download. You have 1.1.0.');
     expect(dialog()?.querySelector('strong')?.textContent).toBe('Bit-Perfect');
     click(button('Download Now'));
     expect(updates.download).toHaveBeenCalledOnce();

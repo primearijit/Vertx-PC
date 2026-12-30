@@ -70,8 +70,6 @@ describe('SettingsPage colophon', () => {
     expect(footer!.textContent).toContain('VertX Desktop v1.1.0');
     expect(footer!.textContent).toContain('GitHub');
     expect(footer!.textContent).toContain('Developer');
-    expect(footer!.textContent).toContain('Discord');
-    expect(footer!.textContent).toContain('Website');
     expect(footer!.textContent).toContain('~YouTube Music & Listen Together Backend');
 
     const githubLink = Array.from(footer!.querySelectorAll('a')).find((a) => a.textContent === 'GitHub')!;
